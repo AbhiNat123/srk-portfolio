@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRK Footwear & Trading Pvt. Ltd.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .heading { font-family: 'Playfair Display', sans-serif; }
+      
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #1e40af;
+            transform: translateY(-2px);
+        }
+      
+        .brand-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .brand-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+        }
+      
+        section { scroll-margin-top: 90px; }
+      
+        .hero-bg {
+            background: linear-gradient(rgba(255,255,255,0.95), rgba(255,255,255,0.97)),
+                        url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+        }
+      
+        .logo-glow {
+            filter: drop-shadow(0 0 20px rgba(59, 130, 246, 0.5));
+        }
+    </style>
+</head>
+<body class="bg-white text-zinc-900">
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-md shadow-sm z-50 border-b">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div>
+                    <div class="font-bold text-2xl tracking-tight">SRK</div>
+                    <div class="text-xs text-zinc-500 -mt-1">Footwear & Trading Pvt. Ltd.</div>
+                </div>
+            </div>
+          
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#about" class="nav-link text-zinc-700">About</a>
+                <a href="#story" class="nav-link text-zinc-700">Our Story</a>
+                <a href="#brands" class="nav-link text-zinc-700">Brands</a>
+                <a href="#engineering" class="nav-link text-zinc-700">Engineering</a>
+                <a href="#quality" class="nav-link text-zinc-700">Quality</a>
+                <a href="#contact" class="nav-link text-zinc-700">Contact</a>
+            </div>
+          
+            <a href="#contact"
+               class="bg-blue-700 hover:bg-blue-800 text-white px-8 py-3 rounded-full font-medium transition-all flex items-center gap-2">
+                <i class="fas fa-envelope"></i>
+                Get In Touch
+            </a>
+        </div>
+    </nav>
+    <!-- Hero -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center gap-2 bg-white/80 backdrop-blur px-6 py-2 rounded-full mb-8 text-sm font-medium">
+                <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+                Established 1997
+            </div>
+          
+            <h1 class="heading text-6xl md:text-7xl font-bold leading-none mb-8 text-zinc-900">
+                Steering Global Footwear Innovation,<br>
+                <span class="text-blue-700">Engineering Absolute Reliability</span>
+            </h1>
+          
+            <p class="text-xl max-w-2xl mx-auto text-zinc-700 mb-12">
+                Empowering markets through high-velocity manufacturing, advanced material science, and uncompromising protective engineering.
+            </p>
+          
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#brands" class="bg-blue-700 hover:bg-blue-800 text-white px-10 py-4 rounded-2xl font-semibold text-lg inline-flex items-center justify-center gap-3 transition-all">
+                    Explore Our Brands <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="border-2 border-blue-700 hover:bg-blue-50 text-blue-700 px-10 py-4 rounded-2xl font-semibold text-lg transition-all">
+                    Visit Our Facility
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Executive Summary -->
+    <section id="about" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="heading text-5xl font-bold mb-12">1. Executive Summary & Corporate Heritage</h2>
+            <div class="prose prose-lg max-w-none">
+                <p>SRK Footwear and Trading Private Limited stands as one of the largest and most progressive footwear manufacturers in India. Founded under the strategic direction of <strong>Mr. Srinivasa Rao</strong>, the company is driven by an uncompromising commitment to manufacturing excellence, technical innovation, and adherence to international regulatory standards.</p>
+              
+                <blockquote class="border-l-4 border-blue-700 pl-8 italic my-10 text-xl">
+                    "Our core mission is to elevate industrial safety and consumer lifestyle products by deploying advanced global engineering technologies. True industrial sustainability is achieved when uncompromising safety compliance perfectly merges with all-day ergonomic comfort, keeping premium quality accessible and highly affordable."
+                    <br><strong>— Mr. Srinivasa Rao, Founder</strong>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+    <!-- Our Story -->
+    <section id="story" class="py-24 bg-zinc-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="heading text-5xl font-bold mb-12">Our Story & Structural Evolution</h2>
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-16">
+                    <div class="flex gap-6">
+                        <div class="w-20"><div class="text-blue-600 font-mono text-4xl font-bold">2017</div></div>
+                        <div>
+                            <h3 class="text-2xl font-semibold mb-3">Domestic Origins</h3>
+                            <p class="text-zinc-600">Incorporated as MSME in Vizianagaram, Andhra Pradesh. Focused on flexible customized development and forward-thinking engineering design.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="w-20"><div class="text-blue-600 font-mono text-4xl font-bold">1997</div></div>
+                        <div>
+                            <h3 class="text-2xl font-semibold mb-3">Global Expansion</h3>
+                            <p class="text-zinc-600">Leveraging SRK Groups Singapore for international capital, compliance, and world-class technology.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="https://picsum.photos/id/1015/800/600" alt="Factory" class="w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Brands -->
+    <section id="brands" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="heading text-5xl font-bold mb-12 text-center">2. Modernized Brand Ecosystem</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="brand-card bg-white border rounded-3xl p-8">
+                    <h3 class="font-bold text-2xl">FOOTPRO</h3>
+                    <p class="text-blue-600">HIGH-PERFORMANCE SAFETY SHOES</p>
+                    <p class="mt-4 text-sm">Steel/composite toe, anti-static, oil & acid resistant, robust heel absorption.</p>
+                </div>
+                <div class="brand-card bg-white border rounded-3xl p-8">
+                    <h3 class="font-bold text-2xl">STONELIGHT</h3>
+                    <p class="text-blue-600">SPORTS & SNEAKERS RANGE</p>
+                    <p class="mt-4 text-sm">Breathable knit, EVA midsoles, modern lifestyle aesthetics.</p>
+                </div>
+                <div class="brand-card bg-white border rounded-3xl p-8">
+                    <h3 class="font-bold text-2xl">STRATES</h3>
+                    <p class="text-blue-600">ADVANCED PU SEGMENT</p>
+                    <p class="mt-4 text-sm">Comfort slippers, office shoes, ergonomic sandals.</p>
+                </div>
+                <div class="brand-card bg-white border rounded-3xl p-8">
+                    <h3 class="font-bold text-2xl">PALMGROO</h3>
+                    <p class="text-blue-600">KIDS FOOTWEAR SEGMENT</p>
+                    <p class="mt-4 text-sm">Vibrant, anatomical, non-toxic designs.</p>
+                </div>
+                <div class="brand-card bg-white border rounded-3xl p-8 lg:col-span-2">
+                    <h3 class="font-bold text-2xl">ALLEN PORCH</h3>
+                    <p class="text-blue-600">ADVANCED CEMENTING SEGMENT</p>
+                    <p class="mt-4 text-sm">Premium professional footwear blending elegance and comfort.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Engineering -->
+    <section id="engineering" class="py-24 bg-zinc-900 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="heading text-5xl font-bold text-center mb-12">3. Product Engineering & Process Compliance</h2>
+            <h3 class="text-3xl text-center mb-12">"Engineered for Safety & Comfort"</h3>
+            <div class="space-y-6 max-w-4xl mx-auto">
+                <div class="flex gap-6"><div class="w-10 font-bold text-blue-400">01</div><div><strong>Raw Material Procurement</strong>: Ethical sourcing of certified materials.</div></div>
+                <div class="flex gap-6"><div class="w-10 font-bold text-blue-400">02</div><div><strong>Material Inspection</strong>: Stress, thickness and color verification.</div></div>
+                <div class="flex gap-6"><div class="w-10 font-bold text-blue-400">03</div><div><strong>Pattern Cutting</strong>: Computerized precision cutting.</div></div>
+                <div class="flex gap-6"><div class="w-10 font-bold text-blue-400">04</div><div><strong>Stitching & Assembly</strong>: High-strength seam reinforcement.</div></div>
+                <div class="flex gap-6"><div class="w-10 font-bold text-blue-400">05</div><div><strong>Lasting</strong>: Precise upper tensioning.</div></div>
+                <div class="flex gap-6"><div class="w-10 font-bold text-blue-400">06</div><div><strong>PVC/PU Injection</strong>: Automated high-pressure bonding.</div></div>
+                <div class="flex gap-6"><div class="w-10 font-bold text-blue-400">07</div><div><strong>Drying & Chilling</strong>: Polymer curing process.</div></div>
+                <div class="flex gap-6"><div class="w-10 font-bold text-blue-400">08</div><div><strong>Multi-Stage QA</strong>: Full inspection of every pair.</div></div>
+            </div>
+        </div>
+    </section>
+    <!-- Quality -->
+    <section id="quality" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="heading text-5xl font-bold text-center mb-12">4. Quality Assurance & Plant Infrastructure</h2>
+            <div class="max-w-5xl mx-auto bg-zinc-900 text-white rounded-3xl overflow-hidden">
+                <table class="w-full">
+                    <thead class="bg-zinc-800">
+                        <tr>
+                            <th class="p-6 text-left">Inspection Vector</th>
+                            <th class="p-6 text-left">Criteria</th>
+                            <th class="p-6 text-left">Protocol</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-zinc-700">
+                        <tr><td class="p-6">Incoming Materials</td><td class="p-6">Traceability, chemical, tensile</td><td class="p-6 text-emerald-400">100% Mandatory</td></tr>
+                        <tr><td class="p-6">In-Process Production</td><td class="p-6">Symmetry, stitch density, pressure</td><td class="p-6 text-emerald-400">Continuous</td></tr>
+                        <tr><td class="p-6">Sole Bonding Check</td><td class="p-6">Adhesion split-strength</td><td class="p-6 text-emerald-400">Zero Tolerance</td></tr>
+                        <tr><td class="p-6">Sizing Verification</td><td class="p-6">Laser dimensional checks</td><td class="p-6 text-emerald-400">Per Batch</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-blue-950 text-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="heading text-5xl font-bold mb-8">Manufacturing Excellence Hub</h2>
+            <div class="max-w-md mx-auto bg-white/10 p-12 rounded-3xl">
+                <p class="font-medium mb-6">GLOBAL PRODUCTION HEADQUARTERS</p>
+                <p>SRK Footwear and Trading Private Limited<br>
+                Plot-1, APITC - IALA, Nellimarla, Saripalli Road,<br>
+                Vizianagaram, Andhra Pradesh - 535217, India</p>
+            </div>
+            <p class="mt-16 text-sm opacity-75">© 2026 SRK Footwear & Trading Pvt. Ltd. • WIPO Protected</p>
+        </div>
+    </section>
+    <script>
+        // Smooth scrolling for all buttons - Fixed & Reliable
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        const navHeight = 90;
+                        const elementPosition = target.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.scrollY - navHeight;
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
